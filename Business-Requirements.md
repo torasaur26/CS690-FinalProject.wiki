@@ -12,7 +12,8 @@ To create an app that sends push notifications to phone throughout the day to re
   * progress is stored in system
 * Frequency of use: can be used at any time to input data
 * Priority: High
-* Functional Requirements: [https://github.com/torasaur26/CS690-FinalProject/issues/1](https://github.com/torasaur26/CS690-FinalProject/issues/1)
+* Functional Requirements: [UC 1 Functional Requirements](https://github.com/torasaur26/CS690-FinalProject/issues/1)
+* Nonfunctional Requirements: [UC1 nonfunctional Requirements](https://github.com/torasaur26/CS690-FinalProject/issues/4)
 ***
 
 **UC2. push reminders to the user to remember their challenges, goals, and to input tracking**
@@ -23,6 +24,8 @@ To create an app that sends push notifications to phone throughout the day to re
   * Liam enters a scheduled time to get reminder to track data IF it has not been inputted
 * Frequency of use: reminders get sent out at set time(s).
 *Priority: Medium
+* Functional Requirements: [UC2 Functional Requirements ](https://github.com/torasaur26/CS690-FinalProject/issues/2)
+* Nonfunctional Requirements: [UC2 Nonfunctional Requirements  ](https://github.com/torasaur26/CS690-FinalProject/issues/5)
 ***
  
 **UC3. review progress and see visuals to completion**
@@ -34,6 +37,7 @@ To create an app that sends push notifications to phone throughout the day to re
   * can review current and past progress
 * Frequency of use: can be used at any time to input data
 * Priority: Medium
-
+* Functional Requirements: [UC3 Functional Requirements](https://github.com/torasaur26/CS690-FinalProject/issues/3)
+* Nonfunctional Requirements: [UC3 Nonfunctional Requirements](https://github.com/torasaur26/CS690-FinalProject/issues/6)
 ***
 
