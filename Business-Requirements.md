@@ -11,7 +11,7 @@ To create an app that sends push notifications to phone throughout the day to re
   * can enter progress into our goals and challenges
   * progress is stored in system
 * Frequency of use: can be used at any time to input data
-
+* Priority: High
 
 ***
 
@@ -22,7 +22,7 @@ To create an app that sends push notifications to phone throughout the day to re
   * Liam sets personal goals challenges
   * Liam enters a scheduled time to get reminder to track data IF it has not been inputted
 * Frequency of use: reminders get sent out at set time(s).
-
+*Priority: Medium
 ***
  
 **UC3. review progress and see visuals to completion**
@@ -33,7 +33,7 @@ To create an app that sends push notifications to phone throughout the day to re
   * app shows fitness goals tracked and shows what still needs to be done to reach goals.
   * can review current and past progress
 * Frequency of use: can be used at any time to input data
-
+* Priority: Medium
 
 ***
 
@@ -52,10 +52,14 @@ To create an app that sends push notifications to phone throughout the day to re
 * > FR2. The app shall store goals and have an accurate and easy to read tracker for users
 
 1. NFR1 - log fitness data into a tracker
-> 
+* > The system shall store workout data securely to prevent data loss
+* > The system shall have a minimal response time for efficiency
 
 2. NFR2 - push reminders to the user to remember their challenges, goals, and to input tracking
-> 
+* > The system shall send out reminder at or within a few minutes of the scheduled time
+* > The app shall work even if user is offline/not connected to the internet
 
 3. NFR3 - review progress and see visuals to completion
-> 
+* > The system shall update progress visuals quickly after being logged
+* > The app shall be accessible on different screen sizes and devices
+
