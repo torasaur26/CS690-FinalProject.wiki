@@ -13,9 +13,11 @@ To create an app that sends push notifications to phone throughout the day to re
 * Frequency of use: can be used at any time to input data
 * Priority: High
 * Functional Requirements: 
-> [FR1](https://github.com/torasaur26/CS690-FinalProject/issues/1)
-> [FR2](https://github.com/torasaur26/CS690-FinalProject/issues/7)
-* Nonfunctional Requirements: [UC1 nonfunctional Requirements](https://github.com/torasaur26/CS690-FinalProject/issues/4)
+* > [FR1](https://github.com/torasaur26/CS690-FinalProject/issues/1)
+* > [FR2](https://github.com/torasaur26/CS690-FinalProject/issues/7)
+* Nonfunctional Requirements: 
+* > [NFR1](https://github.com/paul-kuttiya/CS690-FinalProject/issues/4)
+* > [NFR2](https://github.com/torasaur26/CS690-FinalProject/issues/11)
 ***
 
 **UC2. push reminders to the user to remember their challenges, goals, and to input tracking**
@@ -27,10 +29,14 @@ To create an app that sends push notifications to phone throughout the day to re
 * Frequency of use: reminders get sent out at set time(s).
 *Priority: Medium
 * Functional Requirements: 
-> [FR3](https://github.com/torasaur26/CS690-FinalProject/issues/2)
-> [FR4](https://github.com/torasaur26/CS690-FinalProject/issues/9)
-> [FR5](https://github.com/torasaur26/CS690-FinalProject/issues/10)
-* Nonfunctional Requirements: [UC2 Nonfunctional Requirements  ](https://github.com/torasaur26/CS690-FinalProject/issues/5)
+* > [FR3](https://github.com/torasaur26/CS690-FinalProject/issues/2)
+* > [FR4](https://github.com/torasaur26/CS690-FinalProject/issues/9)
+* > [FR5](https://github.com/torasaur26/CS690-FinalProject/issues/10)
+* Nonfunctional Requirements: 
+* > [NFR3](https://github.com/torasaur26/CS690-FinalProject/issues/2)
+* > [NFR4](https://github.com/torasaur26/CS690-FinalProject/issues/12)
+***
+
 ***
  
 **UC3. review progress and see visuals to completion**
@@ -43,9 +49,11 @@ To create an app that sends push notifications to phone throughout the day to re
 * Frequency of use: can be used at any time to input data
 * Priority: Medium
 * Functional Requirements: 
-> [FR6](https://github.com/torasaur26/CS690-FinalProject/issues/3)
-> [FR7](https://github.com/torasaur26/CS690-FinalProject/issues/8)
-* Nonfunctional Requirements: [UC3 Nonfunctional Requirements](https://github.com/torasaur26/CS690-FinalProject/issues/6)
+* > [FR6](https://github.com/torasaur26/CS690-FinalProject/issues/3)
+* > [FR7](https://github.com/torasaur26/CS690-FinalProject/issues/8)
+* Nonfunctional Requirements: 
+* > [NFR5](https://github.com/torasaur26/CS690-FinalProject/issues/6)
+* > [NFR6](https://github.com/torasaur26/CS690-FinalProject/issues/13)
 ***
 
 # **Constraints**
