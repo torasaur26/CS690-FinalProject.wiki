@@ -12,7 +12,7 @@ To create an app that sends push notifications to phone throughout the day to re
   * progress is stored in system
 * Frequency of use: can be used at any time to input data
 * Priority: High
-
+* Functional Requirements: [https://github.com/torasaur26/CS690-FinalProject/issues/1](https://github.com/torasaur26/CS690-FinalProject/issues/1)
 ***
 
 **UC2. push reminders to the user to remember their challenges, goals, and to input tracking**
