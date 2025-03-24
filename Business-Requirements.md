@@ -6,25 +6,25 @@ To create an app that sends push notifications to phone throughout the day to re
 1. log fitness data into a tracker
 * Actor: Liam/other users
 * Flow
-* * Liam/users opens the app
-* * You can view, input, and review fitness goals
-* * can enter progress into our goals and challenges
-* * progress is stored in system
+  * Liam/users opens the app
+  * You can view, input, and review fitness goals
+  * can enter progress into our goals and challenges
+  * progress is stored in system
 * Frequency of use: can be used at any time to input data
 
 2. push reminders to the user to remember their challenges, goals, and to input tracking
 * Actor: Liam/other users
 * Flow
-* * Liam/users opens the app
-* * Liam sets personal goals challenges
-* * Liam enters a scheduled time to get reminder to track data IF it has not been inputted
+  * Liam/users opens the app
+  * Liam sets personal goals challenges
+  * Liam enters a scheduled time to get reminder to track data IF it has not been inputted
 * Frequency of use: reminders get sent out at set time(s).
  
 3. review progress and see visuals to completion
 * Actor: Liam/other users
 * Flow
-* * Liam/users opens the app
-* * Users select "view progress"
-* * app shows fitness goals tracked and shows what still needs to be done to reach goals.
-* * can review current and past progress
+  * Liam/users opens the app
+  * Users select "view progress"
+  * app shows fitness goals tracked and shows what still needs to be done to reach goals.
+  * can review current and past progress
 * Frequency of use: can be used at any time to input data
