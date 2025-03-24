@@ -41,3 +41,5 @@ To create an app that sends push notifications to phone throughout the day to re
 * Nonfunctional Requirements: [UC3 Nonfunctional Requirements](https://github.com/torasaur26/CS690-FinalProject/issues/6)
 ***
 
+# **Constraints**
+Console Project using .NET version 8
