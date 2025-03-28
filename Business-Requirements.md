@@ -27,8 +27,7 @@ To create an app that sends push notifications to phone throughout the day to re
   * Liam sets personal goals challenges
   * Liam enters a scheduled time to get reminder to track data IF it has not been inputted
 * Frequency of use: reminders get sent out at set time(s).
-
-*Priority: Medium
+* Priority: Medium
 * Functional Requirements: 
 * > [FR3](https://github.com/torasaur26/CS690-FinalProject/issues/2)
 * > [FR4](https://github.com/torasaur26/CS690-FinalProject/issues/9)
