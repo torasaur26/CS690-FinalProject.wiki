@@ -13,7 +13,7 @@ To create an app that sends push notifications to phone throughout the day to re
 * Frequency of use: can be used at any time to input data
 * Priority: High
 * Functional Requirements: 
-* > [FR1](https://github.com/torasaur26/CS690-FinalProject/issues/1)
+* > [FR1 - input workout data](https://github.com/torasaur26/CS690-FinalProject/issues/1)
 * > [FR2](https://github.com/torasaur26/CS690-FinalProject/issues/7)
 * Nonfunctional Requirements: 
 * > [NFR1](https://github.com/paul-kuttiya/CS690-FinalProject/issues/4)
