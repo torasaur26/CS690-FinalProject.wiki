@@ -1,6 +1,6 @@
 # **Business Requirement**
 
-To create an app that sends push notifications to phone throughout the day to remind users to reach their fitness goals. The app will have a tracking system where why can input and review their fitness journeys.
+To create an app that sends push notifications to phone throughout the day to remind users to reach their fitness goals. The app will have a tracking system where they can input and review their fitness journeys.
 
 # **Use Cases**
 **UC1. log fitness data into a tracker**
