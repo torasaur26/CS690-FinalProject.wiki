@@ -5,6 +5,7 @@
 > login to existing account
 > > User name
 > > Password
+
 > create new account
 > > Will need to enter name, age, email, phone number (if they opt into push notifications), and password
 
