@@ -1,14 +1,26 @@
 # **This is a general overview on how to navigate the fitness tracker**
 
 
-## Open application
-> login to existing account
-> > User name
+## **Open Application**
+When app is opened, the user is prompted with two options:
 
-> > Password
+- **Login to Existing Account**
+  - Enter:
+    - Username
+    - Password
 
-> create new account
-> > Will need to enter name, age, email, phone number (if they opt into push notifications), and password
+- **Create New Account**
+  - Enter:
+    - Name
+    - Age
+    - Email
+    - Phone number *(optional, for push notifications)*
+    - Password
+
+---
+
+## **Main Menu**
+The main menu provides three core options:
 
 ## **Main Menu**
 > **The menu will be simple and offer only three options to choose from**
@@ -22,11 +34,12 @@
 
 ## **Current Goals/Challenges**
 * list of goals/challenges
-* > user may select challenge to see the stats and progress bar
-* > > user can select to add data
+* >user may select challenge to see the stats and progress bar
+* > > prompt user to add data
 * > > > if yes, then input required integers
-* > > >  if no, then goes back to 'current goals/challenges' 
+* > > > if no, then goes back to 'current goals/challenges' 
 * > > prompt user to delete challenge/goal
 * > > > > if yes, then deletes
 * > > > > if no, then goes back to 'current goals/challenges'
+
 
