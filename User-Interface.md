@@ -14,32 +14,39 @@ When app is opened, the user is prompted with two options:
     - Name
     - Age
     - Email
-    - Phone number *(optional, for push notifications)*
+    - Phone number *(for push notifications (optional))*
     - Password
 
 ---
 
 ## **Main Menu**
-The main menu provides three core options:
+The main menu provides three options:
 
-## **Main Menu**
-> **The menu will be simple and offer only three options to choose from**
-> 1. Current Goals/Challenges
-> > can view all of current goals and challenges that user has inputted 
-> > user may choose to add data into the current goals/challenges
-> 2. Input new goal/Challenge
-> > Will prompt user to enter a new goal/challenge
-> 3. Settings
-> > The focus here will be push notifications to the user 
+## **1. Current Goals/Challenges**
+- Displays a list of current goals and challenges.
+- User can:
+  - **Select a challenge** in order to:
+    - View stats and progress bar
+    - **Add new progress data**
+      - If *yes*: input required numeric values.
+      - If *no*: return to goal/challenge list.
+    - **Delete challenge**
+      - If *yes*: remove the challenge.
+      - If *no*: return to goal/challenge list.
 
-## **Current Goals/Challenges**
-* list of goals/challenges
-* >user may select challenge to see the stats and progress bar
-* > > prompt user to add data
-* > > > if yes, then input required integers
-* > > > if no, then goes back to 'current goals/challenges' 
-* > > prompt user to delete challenge/goal
-* > > > > if yes, then deletes
-* > > > > if no, then goes back to 'current goals/challenges'
+---
 
+## **2. Input New Goal/Challenge**
+- Prompts the user to enter details for a new challenge.
+- Input:
+  - Goal Name: 
+  - Target Frequency: 
+  - Metric to track:
 
+---
+
+## **3. Settings**
+- Focus is on notifications to user.
+  - Enable/disable push notifications.
+  - Set reminder frequency and time(s).
+  - Update contact info if needed.
