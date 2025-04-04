@@ -22,11 +22,11 @@
 
 ## **Current Goals/Challenges**
 * list of goals/challenges
-> user may select challenge to see the stats and progress bar
-> > user can select to add data
-> > > if yes, then input required integers
-> > >  if no, then goes back to 'current goals/challenges' 
-> > prompt user to delete challenge/goal
-> > > > if yes, then deletes
-> > > > if no, then goes back to 'current goals/challenges'
+* > user may select challenge to see the stats and progress bar
+* > > user can select to add data
+* > > > if yes, then input required integers
+* > > >  if no, then goes back to 'current goals/challenges' 
+* > > prompt user to delete challenge/goal
+* > > > > if yes, then deletes
+* > > > > if no, then goes back to 'current goals/challenges'
 
