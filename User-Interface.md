@@ -1,7 +1,7 @@
-**This is a general overview on how to navigate the fitness tracker**
+# **This is a general overview on how to navigate the fitness tracker**
 
 
-* Open application
+## * Open application
 > login to existing account
 > > User name
 
@@ -10,8 +10,8 @@
 > create new account
 > > Will need to enter name, age, email, phone number (if they opt into push notifications), and password
 
-* Main Menu
-> The menu will be simple and offer only three options to choose from
+## * **Main Menu**
+> **The menu will be simple and offer only three options to choose from**
 > 1. Current Goals/Challenges
 > > can view all of current goals and challenges that user has inputted 
 > > user may choose to add data into the current goals/challenges
@@ -20,7 +20,7 @@
 > 3. Settings
 > > The focus here will be push notifications to the user 
 
-* Current Goals/Challenges
+## * **Current Goals/Challenges**
 > > list of goals/challenges
 > > > user may select challenge to see the stats and progress bar
 > > > prompt user to delete challenge/goal
