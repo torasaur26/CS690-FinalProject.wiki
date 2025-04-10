@@ -30,6 +30,7 @@
 ![image](https://github.com/user-attachments/assets/fba61876-392b-461d-8cf4-51f04102800f)
 
 * When goals are added they will display like the picture below and you may scroll through them and select a goal using 'Enter'.
+
 ![image](https://github.com/user-attachments/assets/b989051c-98a9-4b28-87cd-0030bff9504f)
 
 *When you select a goal, you may add a workout update and see past updates
