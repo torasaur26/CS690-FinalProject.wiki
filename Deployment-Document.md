@@ -19,5 +19,5 @@ https://dotnet.microsoft.com/en-us/download
 * Once open, launch the file using the file path where FitnessApp is saved. (ex. cd "C:\Users\victo\Downloads\FitnessApp")
    * This ensures you are in the right folder
 * run the .dll file using the dotnet command (ex. dotnet .\FitnessApp.dll)
-*This will run the project!
+* This will run the project!
 
