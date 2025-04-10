@@ -41,4 +41,16 @@
 
 ## New Goal/Challenge Page
 
+* You will be prompted to enter the workout name (which will be typed) and the date that you plan to hit your goal.
+
+![image](https://github.com/user-attachments/assets/0741a381-8061-4585-b3d1-c1dfa8e1f813)
+
+* After you press enter, it will take you to a scroll wheel to select the type of workout from the options of 'cardio', 'weight' or 'other'.
+
+![image](https://github.com/user-attachments/assets/1ada53ec-2a39-4234-9e5c-d60b6543b84b)
+
+* After you select, the goal is saved under the 'Goals/Challenge' page
+
+## Exit
+* to log off the app, select the 'exit' option on the main page. 
 
