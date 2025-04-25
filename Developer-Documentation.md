@@ -36,11 +36,16 @@ To run the tests, follow these steps:
 
 ### Running
 1. Go inside the project directory:
-* cd CS690-FinalProject
+   ```bash
+   cd CS690-FinalProject
+
 2. Navigate into the solution:
-* cd FitnessApp
+   ```bash
+   cd FitnessApp
+
 3. Run the project:
-* dotnet run
+   ```bash
+   dotnet run
 
 ### Development
 * create a branch
@@ -51,5 +56,7 @@ To run the tests, follow these steps:
 
 ### Making a release
 * follow these steps within the solutions folder
-1. /workspaces/CS690-FinalProject
-2. dotnet publish
+   ```bash
+   /workspaces/CS690-FinalProject
+   ```bash
+   dotnet publish
