@@ -11,13 +11,13 @@ https://dotnet.microsoft.com/en-us/download
 * Once you're at the latest release page, click on the zip file link named FitnessApp.zip to download onto your device.
 
 # Extract the file
-* Once the zip file has downloaded, locate FitnessApp.zip in your file explorer under downloads.
+* Once the zip file has downloaded, locate CS690-FinalProject.zip in your file explorer under downloads.
 * Once located, extract the file by right clicking on the .zip file and selecting "Extract All...". Follow the steps and add the file to desired location on computer.
 
 * Running the program
 * open preferred terminal (ex. command prompt, Windows PowerShell)
-* Once open, launch the file using the file path where FitnessApp is saved. (ex. cd "C:\Users\victo\Downloads\FitnessApp")
+* Once open, launch the file using the file path where FitnessApp is saved. (ex. cd "C:\Users\victo\Downloads\CS690-FinalProject")
    * This ensures you are in the right folder
-* run the .dll file using the dotnet command (ex. dotnet .\FitnessApp.dll)
+* run the .dll file using the dotnet command (ex. dotnet .\CS690-FinalProject.dll)
 * This will run the project!
 
