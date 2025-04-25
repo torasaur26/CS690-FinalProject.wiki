@@ -58,5 +58,6 @@ To run the tests, follow these steps:
 * follow these steps within the solutions folder
    ```bash
    /workspaces/CS690-FinalProject
+
    ```bash
    dotnet publish
