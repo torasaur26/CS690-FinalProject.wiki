@@ -27,12 +27,12 @@ To get started with the project, clone the repository to your local machine:
 To run the tests, follow these steps:
 
 1. Navigate to the project folder:
-```bash
- cd CS690-FinalProject
+   ```bash
+   cd CS690-FinalProject
 
 2. Run the test command:
-```bash
-dotnet test
+   ```bash
+   dotnet test
 
 ### Running
 1. Go inside the project directory:
