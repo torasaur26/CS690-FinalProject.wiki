@@ -55,9 +55,14 @@ To run the tests, follow these steps:
 * create pull request
 
 ### Making a release
-* follow these steps within the solutions folder
-   ```bash
-   /workspaces/CS690-FinalProject
+* Follow these steps within the solutions folder:
+   1. Navigate to the solution folder:
+      ```bash
+      cd /workspaces/CS690-FinalProject
+      ```
 
-   ```bash
-   dotnet publish
+   2. Run the publish command:
+      ```bash
+      dotnet publish
+      ```
+
