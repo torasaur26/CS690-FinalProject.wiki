@@ -18,6 +18,6 @@ https://dotnet.microsoft.com/en-us/download
 * open preferred terminal (ex. command prompt, Windows PowerShell)
 * Once open, launch the file using the file path where FitnessApp is saved. (ex. cd "C:\Users\victo\Downloads\CS690-FinalProject")
    * This ensures you are in the right folder
-* run the .dll file using the dotnet command (ex. dotnet .\CS690-FinalProject.dll)
+* run the .dll file using the dotnet command (ex. dotnet run)
 * This will run the project!
 
